@@ -3,8 +3,8 @@
  "short_name": "Skolveckan",
  "start_url": "./",
  "display": "standalone",
- "background_color": "#fbf8ff",
- "theme_color": "#c9b8ff",
+ "background_color": "#07030c",
+ "theme_color": "#1c0a2a",
  "icons": [
   {
    "src": "icon-192.png",
